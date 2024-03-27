@@ -5,13 +5,20 @@
 
 Oxytetracycline is an important inhibitor of a couple of bacteria. Its biosynthetic processes are complex. Thus, industrial production mainly depends on classical mutants of Streptomyces rimosus. We want to reveal the key mechanism of the increase in oxytetracycline production by detecting difference between wild-type and hyperproducing strains from multiomics. 
 
-1.2 Type of sample
+1.2 samples and data
 
-R7 is the wildtype strain. HP126 is the hyperproducer strain. DV3 is the null mutant strain. Every strain has three sample A, B, C for repetition.
+We have three types of samples. R7 is the wildtype strain. HP126 is the hyperproducer strain. DV3 is the null mutant strain. 
+We have two type of DNA data and one type of RNA data. DNA short reads is generated form Illumina MiSeq. DNA long reads is generated from Nanopore. RNA reads is generated from Illumina NextSeq. RNA reads data has three repetition.
 
-1.3 Type of data
+|       | R7  | HP126 | DV3 |
+|-------|---------|---------|---------|
+| DNA short reads  | SRR24413071  | SRR24413065  | SRR24413080  |
+| DNA long reads  | SRR24413072  | SRR24413066  | SRR24413081 |
+| RNA reads of sample A| SRR24516464  | SRR24516461 | SRR24516458 |
+| RNA reads  of sample B| SRR24516463  | SRR24516460 | SRR24516457 |
+| RNA reads  of sample C| SRR24516462  | SRR24516459 | SRR24516456 |
 
-
+1.3 analyses and softwares 
 
 
 
