@@ -18,7 +18,12 @@ We have two type of DNA data and one type of RNA data. DNA short reads is genera
 | RNA reads  of sample B| SRR24516463  | SRR24516460 | SRR24516457 |
 | RNA reads  of sample C| SRR24516462  | SRR24516459 | SRR24516456 |
 
-1.3 Analyses and Softwares 
+2 Analyses and Softwares 
+
+3 Time frame
+
+4 Data management plan
+
 
 
 
