@@ -1,15 +1,17 @@
 1 Overview of the project
 
-1.1 Goals
+
+1.1 Goals 
+
 Oxytetracycline is an important inhibitor of a couple of bacteria. Its biosynthetic processes are complex. Thus, industrial production mainly depends on classical mutants of Streptomyces rimosus. We want to reveal the key mechanism of the increase in oxytetracycline production by detecting difference between wild-type and hyperproducing strains from multiomics. 
 
 1.2 Type of sample
-R7 is the wildtype. HP126 is the hyperproducer. 
-| 列1标题 | 列2标题 | 列3标题 |
-|---------|---------|---------|
-| 行1列1  | 行1列2  | 行1列3  |
-| 行2列1  | 行2列2  | 行2列3  |
-| 行3列1  | 行3列2  | 行3列3  |
+
+R7 is the wildtype strain. HP126 is the hyperproducer strain. DV3 is the null mutant strain. Every strain has three sample A, B, C for repetition.
+
+1.3 Type of data
+
+
 
 
 
