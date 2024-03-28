@@ -66,6 +66,15 @@ graph TD;
 
 4 Data management plan
 
+````markdown
+project/
+├── src/
+│   ├── main/
+│   │   ├── java/
+│   │   └── resources/
+│   └── test/
+└── docs/
+````
 
 
 
