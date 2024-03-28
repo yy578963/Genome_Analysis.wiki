@@ -51,7 +51,7 @@ graph TD;
 |-------|---------|---------|---------|---------|---------|---------|
 | 1/4 | -  | DNA short reads quality control  | Incomplete  | Illumina |FastQC | ~ 15 min|
 | 2/4 | -  | DNA short reads trimming  | Incomplete | Illumina| Trimmomatic|< 5 min/sample (2 cores)|
-| 3/4 | -  | DNA long reads preprocessing | Incomplete | -| Porechop|1.5 h|
+| 3/4 | -  | DNA long reads preprocessing | Incomplete | Nanopore| Porechop|1.5 h|
 | 4/4 | -  | DNA long reads assembly | Incomplete | -| FLYE|2 h (2 cores)|
 | 5/4 | -  | DNA data polish | Incomplete | -| PILON|< 5 min (2 cores)|
 | 6/4 | -  | DNA assembly evaluation | Incomplete | - | QUAST/MUMmerplot|< 1 min (2 cores)|
@@ -67,7 +67,7 @@ graph TD;
 4 Data management plan
 
 ````markdown
-project/
+Genome_Analysis/
 ├── src/
 │   ├── main/
 │   │   ├── java/
