@@ -25,11 +25,12 @@ graph TD;
     A[DNA short reads] -->|Quality Control| B[FastQC];
     B -->|Trimming| C[Trimmomatic];
     
-    E[DNA long reads] --> |preprocess| F[Porechop];
+    E[DNA long reads] --> |Quality Control| S[FastQC]
+    S --> |preprocess| F[Porechop];
     F --> |Assembly| T[FLYE];
     
     C --> |Polish| G[PILON];
-    F --> |Polish| G[PILON];
+    T --> |Polish| G[PILON];
     G --> |Map| H[BWA];
     G --> |Evaluate| O[QUAST/MUMmerplot];
     G --> |Synteny comparison| P[BLAST];
@@ -51,6 +52,7 @@ graph TD;
 |-------|---------|---------|---------|---------|---------|---------|
 | 1/4 | -  | DNA short reads quality control  | Incomplete  | Illumina |FastQC | ~ 15 min|
 | 2/4 | -  | DNA short reads trimming  | Incomplete | Illumina| Trimmomatic|< 5 min/sample (2 cores)|
+| 2/4 | -  | DNA long reads quality control  | Incomplete  | Nanopore |FastQC | ~ 15 min|
 | 3/4 | -  | DNA long reads preprocessing | Incomplete | Nanopore| Porechop|1.5 h|
 | 4/4 | -  | DNA long reads assembly | Incomplete | -| FLYE|2 h (2 cores)|
 | 5/4 | -  | DNA data polish | Incomplete | -| PILON|< 5 min (2 cores)|
@@ -67,13 +69,38 @@ graph TD;
 4 Data management plan
 
 ````markdown
-Genome_Analysis/
-├── src/
-│   ├── main/
-│   │   ├── java/
-│   │   └── resources/
-│   └── test/
-└── docs/
+data/
+├── reference_genome/
+├── DNA_data/
+│   ├── raw_data/
+│   │   ├── long_reads/
+│   │   └── short_reads/
+│   ├── quality_controlled_data/
+│   │   ├── long_reads/
+│   │   └── short_reads/
+│   ├── preprocessed_data/
+│   │   ├── long_reads/
+│   │   └── short_reads/
+│   ├── Assembled_data/
+│   │   └── long_reads/
+│   ├── Polished_data/
+│   ├── Evaluation_result/
+│   │   ├── QUAST_result/
+│   │   └── MUMmerplot_result/
+│   ├── Synteny_comparison_result/
+│   ├── Mapped_data/
+│   ├── Annotated_data/
+│   │   ├── PROKKA_result/
+│   │   └── eggNOGmapper_result/
+└── RNA_data/
+    ├── raw_data/
+    ├── quality_controlled_data/
+    ├── preprocessed_data/
+    ├── Mapped_data/
+    ├── Features_Counting_result/
+    │   ├── FeatureCounts_result/
+    │   ├── Htseq_result/
+    └── Differential_Expression_Analyze_result/
 ````
 
 
