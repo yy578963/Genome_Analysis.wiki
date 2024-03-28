@@ -20,7 +20,49 @@ We have two type of DNA data and one type of RNA data. DNA short reads is genera
 
 2 Analyses and Softwares 
 
-3 Time frame
+```mermaid
+graph TD;
+    A[DNA short reads] -->|Quality Control| B[FastQC];
+    B -->|Trimming| C[Trimmomatic];
+    
+    E[DNA long reads] --> |preprocess| F[Porechop];
+    F --> |Assembly| T[FLYE];
+    
+    C --> |Polish| G[PILON];
+    F --> |Polish| G[PILON];
+    G --> |Map| H[BWA];
+    G --> |Evaluate| O[QUAST/MUMmerplot];
+    G --> |Synteny comparison| P[BLAST];
+    H --> |Annotate| I[PROKKA/eggNOGmapper];
+    
+    J[RNA reads data] --> |Quality Control| K[FastQC];
+    K --> |Trimming| Q[Trimmomatic]
+    Q --> |Map| L[BWA];
+    L --> |Features Counting| M[FeatureCounts/Htseq];
+    M --> |Differential Expression Analyze| N[DESeq2];
+
+```
+
+
+
+3 Time plan
+
+| Day      | hours  | Process | Status | Data Type | Software | Estimated Time|
+|-------|---------|---------|---------|---------|---------|---------|
+| 1/4 | -  | DNA short reads quality control  | Incomplete  | Illumina |FastQC | ~ 15 min|
+| 2/4 | -  | DNA short reads trimming  | Incomplete | Illumina| Trimmomatic|< 5 min/sample (2 cores)|
+| 3/4 | -  | DNA long reads preprocessing | Incomplete | -| Porechop|1.5 h|
+| 4/4 | -  | DNA long reads assembly | Incomplete | -| FLYE|2 h (2 cores)|
+| 5/4 | -  | DNA data polish | Incomplete | -| PILON|< 5 min (2 cores)|
+| 6/4 | -  | DNA assembly evaluation | Incomplete | - | QUAST/MUMmerplot|< 1 min (2 cores)|
+| 7/4 | -  | DNA synteny comparison | Incomplete | -|BLAST|< 1 min (2 cores)|
+| 8/4 | -  | DNA mapping | Incomplete | - |BWA|genome indexing: < 1 min (2 cores)/DNA paired-end reads: < 10 min (2 cores)|
+| 9/4 | -  | DNA annotation | Incomplete| - | PROKKA/eggNOGmapper|< 10 min (2 cores)/ ~ 13 h (2 cores)|
+| 10/4 | -  | RNA reads quality control | Incomplete | Illumina| FastQC| ~ 15 min|
+| 11/4 | -  | RNA reads trimming | Incomplete | Illumina| Trimmomatic|< 15 min/sample (2 cores)|
+| 12/4 | -  | RNA mapping | Incomplete | - |BWA|1|
+| 13/4 | -  | RNA features counting |Incomplete| - |FeatureCounts/Htseq|< 5 min/sample (2 cores)/ ~ 30 min/sample (2 cores)|
+| 14/4 | -  | RNA differential expression analysis | Incomplete | - |DESeq2|--|
 
 4 Data management plan
 
