@@ -99,7 +99,7 @@ data/
     ├── Mapped_data/
     ├── Features_Counting_result/
     │   ├── FeatureCounts_result/
-    │   ├── Htseq_result/
+    │   └── Htseq_result/
     └── Differential_Expression_Analyze_result/
 ````
 
