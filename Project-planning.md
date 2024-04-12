@@ -23,7 +23,7 @@ We have two type of DNA data and one type of RNA data. DNA short reads is genera
 ```mermaid
 graph TD;
     A[DNA short reads] -->|Quality Control| B[FastQC];
-    B -->|Trimming| C[Trimmomatic];
+    A -->|Trimming| C[Trimmomatic];
     
     E[DNA long reads] -->  |Assembly| T[FLYE];
     
@@ -35,7 +35,7 @@ graph TD;
     H --> |Annotate| I[PROKKA/eggNOGmapper];
     
     J[RNA reads data] --> |Quality Control| K[FastQC];
-    K --> |Trimming| Q[Trimmomatic]
+    J --> |Trimming| Q[Trimmomatic]
     Q --> |Map| L[BWA];
     L  --> |Features Counting| M[FeatureCounts/Htseq];
     M --> |Differential Expression Analyze| N[DESeq2];
