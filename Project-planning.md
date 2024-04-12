@@ -50,7 +50,7 @@ graph TD;
 |-------|---------|---------|---------|---------|---------|---------|
 | 4/8 | ~ 2 min  | DNA short reads quality control  | complete  | Illumina |FastQC | ~ 15 min|
 | 4/12 | ~ 8 min   | DNA short reads trimming  | complete | Illumina| Trimmomatic|< 5 min/sample (2 cores)|
-| 4/4 | -  | DNA long reads assembly | Incomplete | -| FLYE|2 h (2 cores)|
+| 4/12 | -  | DNA long reads assembly | Incomplete | Nanopore| FLYE|2 h (2 cores)|
 | 5/4 | -  | DNA data polish | Incomplete | -| PILON|< 5 min (2 cores)|
 | 6/4 | -  | DNA assembly evaluation | Incomplete | - | QUAST/MUMmerplot|< 1 min (2 cores)|
 | 7/4 | -  | DNA synteny comparison | Incomplete | -|BLAST|< 1 min (2 cores)|
