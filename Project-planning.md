@@ -37,8 +37,7 @@ graph TD;
     J[RNA reads data] --> |Quality Control| K[FastQC];
     K --> |Trimming| Q[Trimmomatic]
     Q --> |Map| L[BWA];
-    L --> |Polish| U[PILON]
-    U --> |Features Counting| M[FeatureCounts/Htseq];
+    L  --> |Features Counting| M[FeatureCounts/Htseq];
     M --> |Differential Expression Analyze| N[DESeq2];
 
 ```
