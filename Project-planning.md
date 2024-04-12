@@ -25,13 +25,11 @@ graph TD;
     A[DNA short reads] -->|Quality Control| B[FastQC];
     B -->|Trimming| C[Trimmomatic];
     
-    E[DNA long reads] --> |Quality Control| S[FastQC]
-    S --> |preprocess| F[Porechop];
-    F --> |Assembly| T[FLYE];
+    E[DNA long reads] -->  |Assembly| T[FLYE];
     
-    C --> |Polish| G[PILON];
-    T --> |Polish| G[PILON];
-    G --> |Map| H[BWA];
+    C --> |Map| G[BWA];
+    T --> |Map| G[BWA];
+    G --> |Polish| H[PILON];
     G --> |Evaluate| O[QUAST/MUMmerplot];
     G --> |Synteny comparison| P[BLAST];
     H --> |Annotate| I[PROKKA/eggNOGmapper];
@@ -39,7 +37,8 @@ graph TD;
     J[RNA reads data] --> |Quality Control| K[FastQC];
     K --> |Trimming| Q[Trimmomatic]
     Q --> |Map| L[BWA];
-    L --> |Features Counting| M[FeatureCounts/Htseq];
+    L --> |Polish| U[PILON]
+    U --> |Features Counting| M[FeatureCounts/Htseq];
     M --> |Differential Expression Analyze| N[DESeq2];
 
 ```
