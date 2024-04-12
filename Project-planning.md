@@ -49,7 +49,7 @@ graph TD;
 | Day      | hours  | Process | Status | Data Type | Software | Estimated Time|
 |-------|---------|---------|---------|---------|---------|---------|
 | 4/8 | ~2 min  | DNA short reads quality control  | complete  | Illumina |FastQC | ~ 15 min|
-| 2/4 | -  | DNA short reads trimming  | Incomplete | Illumina| Trimmomatic|< 5 min/sample (2 cores)|
+| 4/12 | -  | DNA short reads trimming  | Incomplete | Illumina| Trimmomatic|< 5 min/sample (2 cores)|
 | 2/4 | -  | DNA long reads quality control  | Incomplete  | Nanopore |FastQC | ~ 15 min|
 | 3/4 | -  | DNA long reads preprocessing | Incomplete | Nanopore| Porechop|1.5 h|
 | 4/4 | -  | DNA long reads assembly | Incomplete | -| FLYE|2 h (2 cores)|
