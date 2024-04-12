@@ -56,8 +56,8 @@ graph TD;
 | 7/4 | -  | DNA synteny comparison | Incomplete | -|BLAST|< 1 min (2 cores)|
 | 8/4 | -  | DNA mapping | Incomplete | - |BWA|genome indexing: < 1 min (2 cores)/DNA paired-end reads: < 10 min (2 cores)|
 | 9/4 | -  | DNA annotation | Incomplete| - | PROKKA/eggNOGmapper|< 10 min (2 cores)/ ~ 13 h (2 cores)|
-| 4/12 | ~ 15 min  | RNA reads quality control | Incomplete | Illumina| FastQC| ~ 15 min|
-| 11/4 | -  | RNA reads trimming | Incomplete | Illumina| Trimmomatic|< 15 min/sample (2 cores)|
+| 4/12 | ~ 15 min  | RNA reads quality control | complete | Illumina| FastQC| ~ 15 min|
+| 4/12 | -  | RNA reads trimming | Incomplete | Illumina| Trimmomatic|< 15 min/sample (2 cores)|
 | 12/4 | -  | RNA mapping | Incomplete | - |BWA|1|
 | 13/4 | -  | RNA features counting |Incomplete| - |FeatureCounts/Htseq|< 5 min/sample (2 cores)/ ~ 30 min/sample (2 cores)|
 | 14/4 | -  | RNA differential expression analysis | Incomplete | - |DESeq2|--|
