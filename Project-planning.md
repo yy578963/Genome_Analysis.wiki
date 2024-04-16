@@ -51,9 +51,9 @@ graph TD;
 | 4/8 | ~ 2 min  | DNA short reads quality control  | complete  | Illumina |FastQC | ~ 15 min|
 | 4/12 | ~ 8 min   | DNA short reads trimming  | complete | Illumina| Trimmomatic|< 5 min/sample (2 cores)|
 | 4/12 | ~ 5 h  | DNA long reads assembly | complete | Nanopore| FLYE|2 h (2 cores)|
-| 4/16 | -  | DNA mapping | Incomplete | - |BWA|genome indexing: < 1 min (2 cores)/DNA paired-end reads: < 10 min (2 cores)|
-| 6/4 | -  | DNA assembly evaluation | Incomplete | - | QUAST/MUMmerplot|< 1 min (2 cores)|
+| 4/16 | genome indexing: < 1 min/13.49  | DNA mapping | Incomplete | - |BWA|genome indexing: < 1 min (2 cores)/DNA paired-end reads: < 10 min (2 cores)|
 | 5/4 | -  | DNA data polish | Incomplete | -| PILON|< 5 min (2 cores)|
+| 6/4 | -  | DNA assembly evaluation | Incomplete | - | QUAST/MUMmerplot|< 1 min (2 cores)|
 | 7/4 | -  | DNA synteny comparison | Incomplete | -|BLAST|< 1 min (2 cores)|
 | 9/4 | -  | DNA annotation | Incomplete| - | PROKKA/eggNOGmapper|< 10 min (2 cores)/ ~ 13 h (2 cores)|
 | 4/12 | ~ 15 min  | RNA reads quality control | complete | Illumina| FastQC| ~ 15 min|
