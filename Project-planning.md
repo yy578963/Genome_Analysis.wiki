@@ -30,8 +30,8 @@ graph TD;
     C --> |Map| G[BWA];
     T --> |Map| G[BWA];
     G --> |Polish| H[PILON];
-    G --> |Evaluate| O[QUAST/MUMmerplot];
-    G --> |Synteny comparison| P[BLAST];
+    H --> |Evaluate| O[QUAST/MUMmerplot];
+    H --> |Synteny comparison| P[BLAST];
     H --> |Annotate| I[PROKKA/eggNOGmapper];
     
     J[RNA reads data] --> |Quality Control| K[FastQC];
