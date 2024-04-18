@@ -55,7 +55,7 @@ graph TD;
 | 4/17 | ~ 4 min  | DNA data polish | complete | -| PILON|< 5 min (2 cores)|
 | 4/18 | ~ 1 min/~ 1 min | DNA assembly evaluation | complete | - | QUAST/MUMmerplot| < 1 min (2 cores)/< 1 min (2 cores)|
 | 7/4 | -  | DNA synteny comparison | Incomplete | -|BLAST|< 1 min (2 cores)|
-| 4/18 | -  | DNA annotation | Incomplete| - | PROKKA/eggNOGmapper|< 10 min (2 cores)/ ~ 13 h (2 cores)|
+| 4/18 | ~ 40 min/  | DNA annotation | Incomplete| - | PROKKA/eggNOGmapper|< 10 min (2 cores)/ ~ 13 h (2 cores)|
 | 4/12 | ~ 15 min  | RNA reads quality control | complete | Illumina| FastQC| ~ 15 min|
 | 4/12 | ~ 25 min  | RNA reads trimming | complete | Illumina| Trimmomatic|< 15 min/sample (2 cores)|
 | 4/18 | -  | RNA mapping | Incomplete | - |BWA|< 15 min/sample (2 cores)|
