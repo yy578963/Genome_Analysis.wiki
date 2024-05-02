@@ -59,7 +59,7 @@ graph TD;
 | 4/12 | ~ 15 min  | RNA reads quality control | complete | Illumina| FastQC| ~ 15 min|
 | 4/12 | ~ 25 min  | RNA reads trimming | complete | Illumina| Trimmomatic|< 15 min/sample (2 cores)|
 | 4/18 | ~ 2 h | RNA mapping | complete | - |BWA|< 15 min/sample (2 cores)|
-| 13/4 | -  | RNA features counting |Incomplete| - |FeatureCounts/Htseq|< 5 min/sample (2 cores)/ ~ 30 min/sample (2 cores)|
+| 13/4 | ~ 2 min/  | RNA features counting |Incomplete| - |FeatureCounts/Htseq|< 5 min/sample (2 cores)/ ~ 30 min/sample (2 cores)|
 | 14/4 | -  | RNA differential expression analysis | Incomplete | - |DESeq2|--|
 
 4 Data management plan
