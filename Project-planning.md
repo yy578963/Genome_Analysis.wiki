@@ -77,7 +77,6 @@ data/
 │   ├── preprocessed_data/
 │   │   └── short_reads/
 │   ├── Assembled_data/
-│   │   └── long_reads/
 │   ├── Polished_data/
 │   ├── Evaluation_result/
 │   │   ├── QUAST_result/
