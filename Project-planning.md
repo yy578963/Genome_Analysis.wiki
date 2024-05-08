@@ -88,6 +88,8 @@ data/
 └── RNA_data/
     ├── raw_data/
     ├── quality_controlled_data/
+    │   ├── before_trimming/
+    │   └── after_trimming
     ├── preprocessed_data/
     ├── Mapped_data/
     ├── Features_Counting_result/
