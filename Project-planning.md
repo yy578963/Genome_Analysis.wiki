@@ -75,7 +75,6 @@ data/
 │   │   ├── before_trimming/
 │   │   └── after_trimming
 │   ├── preprocessed_data/
-│   │   └── short_reads/
 │   ├── Assembled_data/
 │   ├── Polished_data/
 │   ├── Evaluation_result/
