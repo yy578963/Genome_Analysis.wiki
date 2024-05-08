@@ -36,7 +36,8 @@ graph TD;
     H --> |Annotate| I[PROKKA/eggNOGmapper];
     
     J[RNA reads data] --> |Quality Control| K[FastQC];
-    J --> |Trimming| Q[Trimmomatic]
+    J --> |Trimming| Q[Trimmomatic];
+    Q --> |Quality Control| K[FastQC];
     Q --> |Map| L[BWA];
     L  --> |Features Counting| M[FeatureCounts/Htseq];
     M --> |Differential Expression Analyze| N[DESeq2];
