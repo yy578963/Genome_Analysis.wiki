@@ -24,6 +24,7 @@ We have two type of DNA data and one type of RNA data. DNA short reads is genera
 graph TD;
     A[DNA short reads] -->|Quality Control| B[FastQC];
     A -->|Trimming| C[Trimmomatic];
+    C --> |Quality Control| B[FastQC];
     
     E[DNA long reads] -->  |Assembly| T[FLYE];
     
