@@ -73,7 +73,7 @@ data/
 │   │   └── short_reads/
 │   ├── quality_controlled_data/
 │   │   ├── before_trimming/
-│   │   └── after_trimming
+│   │   └── after_trimming/
 │   ├── preprocessed_data/
 │   ├── Assembled_data/
 │   ├── Polished_data/
@@ -89,7 +89,7 @@ data/
     ├── raw_data/
     ├── quality_controlled_data/
     │   ├── before_trimming/
-    │   └── after_trimming
+    │   └── after_trimming/
     ├── preprocessed_data/
     ├── Mapped_data/
     ├── Features_Counting_result/
