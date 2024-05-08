@@ -72,7 +72,8 @@ data/
 │   │   ├── long_reads/
 │   │   └── short_reads/
 │   ├── quality_controlled_data/
-│   │   └── short_reads/
+│   │   ├── before_trimming/
+│   │   └── after_trimming
 │   ├── preprocessed_data/
 │   │   └── short_reads/
 │   ├── Assembled_data/
