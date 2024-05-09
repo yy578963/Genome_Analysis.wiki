@@ -78,12 +78,12 @@ data/
 │   │   └── after_trimming/
 │   ├── preprocessed_data/
 │   ├── Assembled_data/
+│   ├── Mapped_data/
 │   ├── Polished_data/
 │   ├── Evaluation_result/
 │   │   ├── QUAST_result/
 │   │   └── MUMmerplot_result/
 │   ├── Synteny_comparison_result/
-│   ├── Mapped_data/
 │   ├── Annotated_data/
 │   │   ├── PROKKA_result/
 │   │   └── eggNOGmapper_result/
