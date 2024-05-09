@@ -87,17 +87,23 @@ data/
 │   ├── Annotated_data/
 │   │   ├── PROKKA_result/
 │   │   └── eggNOGmapper_result/
-└── RNA_data/
+├── RNA_data/
+│   ├── raw_data/
+│   ├── quality_controlled_data/
+│   │   ├── before_trimming/
+│   │   └── after_trimming/
+│   ├── preprocessed_data/
+│   ├── Mapped_data/
+│   │   ├── R7_to_R7/
+│   │   ├── HP126_to_R7/
+│   │   └── DV3_to_R7/
+│   ├── Features_Counting_result/
+│   │   ├── FeatureCounts_result/
+│   │   └── Htseq_result/
+│   └── Differential_Expression_Analyze_result/
+└── code/
     ├── raw_data/
-    ├── quality_controlled_data/
-    │   ├── before_trimming/
-    │   └── after_trimming/
-    ├── preprocessed_data/
-    ├── Mapped_data/
-    ├── Features_Counting_result/
-    │   ├── FeatureCounts_result/
-    │   └── Htseq_result/
-    └── Differential_Expression_Analyze_result/
+    
 ````
 
 
