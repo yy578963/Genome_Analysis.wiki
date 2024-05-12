@@ -51,18 +51,18 @@ graph TD;
 | Day      | hours  | Process | Status | Data Type | Software | Estimated Time|
 |-------|---------|---------|---------|---------|---------|---------|
 | 4/8 | ~ 2 min  | DNA short reads quality control  | complete  | Illumina |FastQC | ~ 15 min|
-| 4/12 | ~ 4 min/sample   | DNA short reads trimming  | complete | Illumina| Trimmomatic|< 5 min/sample (2 cores)|
-| 4/12 | ~ 5 h  | DNA long reads assembly | complete | Nanopore| FLYE|2 h (2 cores)|
+| 4/12 | ~ 6 min   | DNA short reads trimming  | complete | -| Trimmomatic|< 5 min/sample (2 cores)|
+| 4/12 | ~ 7 h  | DNA long reads assembly | complete | Nanopore| FLYE|2 h (2 cores)|
 | 4/16 | ~ 10 s/~ 15 min | DNA mapping | complete | - |BWA|genome indexing: < 1 min (2 cores)/DNA paired-end reads: < 10 min (2 cores)|
-| 4/17 | ~ 4 min  | DNA data polish | complete | -| PILON|< 5 min (2 cores)|
+| 4/17 | ~ 5 min  | DNA data polish | complete | -| PILON|< 5 min (2 cores)|
 | 4/18 | ~ 1 min/~ 1 min | DNA assembly evaluation | complete | - | QUAST/MUMmerplot| < 1 min (2 cores)/< 1 min (2 cores)|
 | 5/2 | ~ 2 min  | DNA synteny comparison | complete | -|BLAST|< 1 min (2 cores)|
-| 4/18 | ~ 40 min/  | DNA annotation | complete| - | PROKKA/eggNOGmapper|< 10 min (2 cores)/ ~ 13 h (2 cores)|
-| 4/12 | ~ 15 min  | RNA reads quality control | complete | Illumina| FastQC| ~ 15 min|
-| 4/12 | ~ 25 min  | RNA reads trimming | complete | Illumina| Trimmomatic|< 15 min/sample (2 cores)|
-| 4/18 | ~ 2 h | RNA mapping | complete | - |BWA|< 15 min/sample (2 cores)|
-| 13/4 | ~ 2 min/  | RNA features counting |Incomplete| - |FeatureCounts/Htseq|< 5 min/sample (2 cores)/ ~ 30 min/sample (2 cores)|
-| 14/4 | -  | RNA differential expression analysis | Incomplete | - |DESeq2|--|
+| 4/18 | ~ 1 h  | DNA annotation | complete| - | PROKKA|< 10 min (2 cores)|
+| 4/12 | ~ 20 min  | RNA reads quality control | complete | Illumina| FastQC| ~ 15 min|
+| 4/12 | ~ 35 min  | RNA reads trimming | complete | Illumina| Trimmomatic|< 15 min/sample (2 cores)|
+| 4/18 | ~ 3 h | RNA mapping | complete | - |BWA|< 15 min/sample (2 cores)|
+| 4/20 | ~ 3 min/ ~ 3 h | RNA features counting |complete| - |FeatureCounts/Htseq|< 5 min/sample (2 cores)/ ~ 30 min/sample (2 cores)|
+| 4/26 | ~ 2 min  | RNA differential expression analysis | complete | - |DESeq2|--|
 
 4 Data management plan
 
@@ -102,8 +102,15 @@ data/
 │   │   └── Htseq_result/
 │   └── Differential_Expression_Analyze_result/
 └── code/
-    ├── raw_data/
-    
+    ├── quality_control/
+    ├── preprocess/
+    ├── assembly/
+    ├── map/
+    ├── polish/
+    ├── assembly_evaluation/
+    ├── annotate/
+    ├── synteny_comparison/
+    └── features_counting/    
 ````
 
 
