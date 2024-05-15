@@ -33,7 +33,7 @@ graph TD;
     G --> |Polish| H[PILON];
     H --> |Evaluate| O[QUAST/MUMmerplot];
     H --> |Synteny comparison| P[BLAST];
-    H --> |Annotate| I[PROKKA/eggNOGmapper];
+    H --> |Annotate| I[PROKKA];
     
     J[RNA reads data] --> |Quality Control| K[FastQC];
     J --> |Trimming| Q[Trimmomatic];
@@ -85,8 +85,6 @@ data/
 │   │   └── MUMmerplot_result/
 │   ├── Synteny_comparison_result/
 │   ├── Annotated_data/
-│   │   ├── PROKKA_result/
-│   │   └── eggNOGmapper_result/
 ├── RNA_data/
 │   ├── raw_data/
 │   ├── quality_controlled_data/
