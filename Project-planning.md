@@ -110,6 +110,7 @@ data/
     ├── assembly_evaluation/
     ├── annotate/
     ├── synteny_comparison/
+    ├── differential_expression_analyze/
     └── features_counting/    
 ````
 
