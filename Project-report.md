@@ -59,7 +59,7 @@ Finally, I draw the heatmap together will these 3 strains after choosing the top
 ![1](images/FeatureCounts_All_heatmap.png)
 |:--:|
 | FeatureCounts all heatmap |
-![2](images/Htseq_All_heatmap.png)
+![s](images/Htseq_All_heatmap.png)
 | Htseq all heatmap |
 
 4 Conclusion
