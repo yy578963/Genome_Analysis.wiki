@@ -5,7 +5,6 @@ I did the project with the paper  _Systems biology of industrial oxytetracycline
 2 Methods
 
 The pipeline is shown in project planning and its correspondent codes have been uploaded.
-
 3 Results
 
 3.1 DNA short reads quality control and trimming
