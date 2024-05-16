@@ -59,6 +59,7 @@ Finally, I draw the heatmap together will these 3 strains after choosing the top
 ![1](images/FeatureCounts_All_heatmap.png)
 |:--:|
 | FeatureCounts all heatmap |
+![](images/Htseq_all_heatmap.png)
 
 Another heatmap plot is stored under images/.
 
