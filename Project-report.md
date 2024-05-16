@@ -10,11 +10,11 @@ The pipeline is shown in project planning and its correspondent codes have been 
 
 3.1 DNA short reads quality control and trimming
 
-The DNA short reads raw data have a relatively high quality, per base sequence quality is always higher than 20 before trimming. After trimming, some end part has been removed, per base sequence quality is always higher than 26, most part is higher 30. And also, around 60k reads have been discarded.
+The DNA short reads raw data have a relatively high quality, per base sequence quality is always higher than 20 before trimming. After trimming, some end part has been removed, per base sequence quality is always higher than 26, most part is higher 30. And also, around 60k reads with low quality have been discarded. 
 
 3.2 DNA long reads assembly
 
-For HP126 and DV3, I get 4 contigs. For R7, I get 2 contigs.
+For mutant strains HP126 and DV3, I get 4 contigs. For wild strain R7, I get 2 contigs.
 
 3.3 DNA data mapping
 
@@ -42,17 +42,19 @@ Per base sequence quality doesn't change after trimming, all is higher than 32. 
 
 3.9 RNA mapping 
 
-At least 99.59% reads have been mapped. No secondary alignments. Little supplementary alignments. No duplicates. Small number of reads for cross-chromosome alignment and single-ended alignment. Very higher properly paired reads. These results means that data is very high.
+At least 99.59% reads have been mapped. No secondary alignments. Little supplementary alignments. No duplicates. Small number of reads for cross-chromosome alignment and single-ended alignment. Very higher properly paired reads. These results means that data has a very high quality.
 
 3.10 Features Counting
 
 8412 features have been record by both FeatureCounts and Htseq. 
 
 3.11 Differential Expression Analyze
-First, I draw the PCA plot to the count result from both tools. Form the plot, it is easy to see some features exist to distinguish DV3, R7 and HP126.
+First, I use DEseq R package to pre-process data. Filter the genes with the gene expression count in all samples to 0. Then use DESeq()  to estimate of discreteness of gene expression level, build a model, calculate log2 fold change, adjusted p-value. 
+
+Second, I draw the PCA plot using the count result from both tools. Form the plot, it is easy to see some features exist to distinguish DV3, R7 and HP126.
 The plots are stored under images/.
 
-Second, I draw the volcano plot between DV3/R7 and HP126/R7, I can find a lot of gene have changed their expression level. 
+Then, I draw the volcano plot between DV3/R7 and HP126/R7, I can find a lot of gene have changed their expression level. 
 The plots are stored under images/.
 
 Finally, I draw the heatmap together will these 3 strains after choosing the top 30 genes with the most significant changes. 
