@@ -60,9 +60,10 @@ Finally, I draw the heatmap together will these 3 strains after choosing the top
 |:--:|
 | FeatureCounts all heatmap |
 ![2](images/Htseq_All_heatmap.png)
-|:--:|
 | Htseq all heatmap |
+
 4 Conclusion
-From the DNA short reads quality control and trimming to RNA mapping, It turns out that we have a very good data set for differential expression analysis. 
+From the DNA short reads quality control and trimming to RNA mapping, it turns out that we have a very good data set for differential expression analysis. 
+From the heatmap, 
 
 5 Discussion
