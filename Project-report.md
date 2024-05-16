@@ -63,7 +63,7 @@ Second, I draw the volcano plot between DV3/R7 and HP126/R7, I can find a lot of
 | Htseq DV3 to R7 valcano |
 ![4](images/FeatureCounts_HP126_to_R7_valcano.png)
 | FeatureCounts HP126 to R7 valcano |
-![d](images/Htseq_HP126_to_R7_valcano.png)
+![6](images/Htseq_HP126_to_R7_valcano.png)
 | Htseq HP126 to R7 valcano |
 
 Finally, I draw the heatmap together will these 3 strains after choosing the top 30 genes with the most significant changes. 
