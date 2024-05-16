@@ -59,7 +59,7 @@ Finally, I draw the heatmap together will these 3 strains after choosing the top
 ![1](images/FeatureCounts_All_heatmap.png)
 |:--:|
 | FeatureCounts all heatmap |
-![](images/Htseq_all_heatmap.png)
+
 
 Another heatmap plot is stored under images/.
 
@@ -71,3 +71,5 @@ From the DNA short reads quality control and trimming to RNA mapping, it turns o
 From the heatmap, we can find that the differences between wild type R7 and two mutant types mainly concentrated top 14 genes. So we draw conclusions, the mutation method has led to the expression of these genes' expression mutations.
 
 Null and high-product mutations are similar in the top 14 genes. It is hard to distinguish them only from the top 14. We can find OKNEPMEG_02319 has the maximum difference. And also, OKNEPMEG_08417, OKNEPMEG_06082, OKNEPMEG_06399 are also easy to  distinguish them. So we can conclude that these are the genes that cause null mutations and high-product mutations are OKNEPMEG_02319 and other genes that can help us to distinguish.
+
+Another heatmap has a similar result. Top 9 genes can be used to distinguish wild type R7 and two mutant types. If we need to distinguish two mutant types, we need to combine OKNEPMEG_01083, OKNEPMEG_02019 and so on. 
