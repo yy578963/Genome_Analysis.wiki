@@ -57,6 +57,7 @@ First, I draw the PCA plot to the count result from both tools. Form the plot, i
 
 Second, I draw the volcano plot between DV3/R7 and HP126/R7, I can find a lot of gene have changed their expression level. 
 ![3](images/FeatureCounts_DV3_to_R7_valcano.png)
+|:--:|
 | FeatureCounts DV3 to R7 valcano |
 ![4](images/Htseq_DV3_to_R7_valcano.png)
 | Htseq DV3 to R7 valcano |
