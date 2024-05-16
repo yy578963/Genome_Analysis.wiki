@@ -52,6 +52,7 @@ First, I draw the PCA plot to the count result from both tools. Form the plot, i
 ![Htseq_all_PCA](images/Htseq_All_PCA.png)
 |:--:|
 | Htseq all PCA |
+
 Second, I draw the volcano plot between DV3/R7 and HP126/R7, I can find a lot of gene have changed their expression level. 
 Finally, I draw the heatmap together will these 3 strains after choosing the top 30 genes with the most significant changes. 
 
