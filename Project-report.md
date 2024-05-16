@@ -5,6 +5,7 @@ I did the project with the paper  _Systems biology of industrial oxytetracycline
 2 Methods
 
 The pipeline is shown in project planning and its correspondent codes have been uploaded.
+
 3 Results
 
 3.1 DNA short reads quality control and trimming
@@ -55,9 +56,13 @@ Second, I draw the volcano plot between DV3/R7 and HP126/R7, I can find a lot of
 The plots are stored under images/.
 
 Finally, I draw the heatmap together will these 3 strains after choosing the top 30 genes with the most significant changes. 
-The plots are stored under images/.
-
-
+![1](images/FeatureCounts_All_heatmap.png)
+|:--:|
+| FeatureCounts all heatmap |
+![2](images/Htseq_All_heatmap.png)
+|:--:|
+| Htseq all heatmap |
 4 Conclusion
+From the DNA short reads quality control and trimming to RNA mapping, It turns out that we have a very good data set for differential expression analysis. 
 
 5 Discussion
