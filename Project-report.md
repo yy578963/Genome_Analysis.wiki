@@ -61,16 +61,15 @@ At least 99.59% reads have been mapped. No secondary alignments. Little suppleme
 First, I use DEseq R package to pre-process data. Filter the genes with the gene expression count in all samples to 0. Then use DESeq()  to estimate of discreteness of gene expression level, build a model, calculate log2 fold change, adjusted p-value. 
 
 Second, I draw the PCA plot using the count result from both tools. Form the plot, it is easy to see some features exist to distinguish DV3, R7 and HP126.
-|:--:|
-![](images/FeatureCounts_All_PCA.png)
-| FeatureCounts result to PCA |
-![](images/Htseq_All_PCA.png)
-| Htseq result to PCA |
+| FeatureCounts result to PCA | Htseq result to PCA |
+|:--:|:--:|
+| ![](images/FeatureCounts_All_PCA.png) | ![](images/Htseq_All_PCA.png) |
+
 
 Then, I draw the volcano plot between DV3/R7 and HP126/R7, I can find a lot of gene have changed their expression level. 
 | FeatureCounts DV3 and R7 volcano | Htseq DV3 and R7 volcano |
 |:--:|:--:|
-| ![](images/FeatureCounts_DV3_to_R7_valcano.png) | ![](images/Htseq_DV3_to_R7_valcano.png
+| ![](images/FeatureCounts_DV3_to_R7_valcano.png) | ![](images/Htseq_DV3_to_R7_valcano.png |
 
 
 
