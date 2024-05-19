@@ -68,7 +68,15 @@ Second, I draw the PCA plot using the count result from both tools. Form the plo
 | Htseq result to PCA |
 
 Then, I draw the volcano plot between DV3/R7 and HP126/R7, I can find a lot of gene have changed their expression level. 
-The plots are stored under images/.
+|:--:|
+![](images/FeatureCounts_DV3_to_R7_valcano.png)
+| FeatureCounts DV3 and R7 valcano |
+![](images/FeatureCounts_HP126_to_R7_valcano.png)
+| FeatureCounts HP126 and R7 valcano |
+![](images/Htseq_DV3_to_R7_valcano.png)
+| Htseq DV3 and R7 valcano |
+![](images/Htseq_HP126_to_R7_valcano.png)
+| Htseq HP126 and R7 valcano |
 
 Finally, I draw the heatmap together will these 3 strains after choosing the top 30 genes with the most significant changes. 
 ![1](images/FeatureCounts_All_heatmap.png)
@@ -76,7 +84,7 @@ Finally, I draw the heatmap together will these 3 strains after choosing the top
 | FeatureCounts all heatmap |
 ![](https://github.com/yy578963/Genome_Analysis/blob/main/images/Htseq_All_heatmap.png)
 | Htseq all heatmap |
-Another heatmap plot is stored under images/.
+
 
 
 4 Conclusion
