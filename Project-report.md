@@ -71,10 +71,12 @@ Then, I draw the volcano plot between DV3/R7 and HP126/R7, I can find a lot of g
 |:--:|
 ![](images/FeatureCounts_DV3_to_R7_valcano.png)
 | FeatureCounts DV3 and R7 valcano |
-![](images/FeatureCounts_HP126_to_R7_valcano.png)
-| FeatureCounts HP126 and R7 valcano |
 ![](images/Htseq_DV3_to_R7_valcano.png)
 | Htseq DV3 and R7 valcano |
+
+|:--:|
+![](images/FeatureCounts_HP126_to_R7_valcano.png)
+| FeatureCounts HP126 and R7 valcano |
 ![](images/Htseq_HP126_to_R7_valcano.png)
 | Htseq HP126 and R7 valcano |
 
