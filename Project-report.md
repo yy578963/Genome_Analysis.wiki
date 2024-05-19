@@ -41,22 +41,24 @@ From MUMmerplot, almost all the comparison results have a percentage of identity
 
 ## 3.6 Synteny comparison 
 
-The comparison coverage rate is 99%, and the similarity is also 99.99%, this means synteny does exit.
+The comparison coverage rate is 99%, and the similarity is also 99.99%.
 ![](https://github.com/yy578963/Genome_Analysis/blob/main/images/DV3_to_R7_act.png)
 |:--:|
 | DV3 and R7 synteny comparison|
 ![](https://github.com/yy578963/Genome_Analysis/blob/main/images/HP126_to_R7_act.png)
 | HP126 and R7 synteny comparison|
 
-
+In both picture, R7 genome locates on the bottom. From the picture, we can clear get that a big part of genome locates on the end of wild type have moved to the beginning part of both mutant types. And there are also a lot of small part exchange. We can infer that these are the mutant effect, changing the order of genome. 
 
 ![](https://github.com/yy578963/Genome_Analysis/blob/main/images/HP126_to_DV3_act.png)
 |:--:|
 | HP126 and DV3 synteny comparison|
 
+In this picture, DV3 genome locates on the bottom. We can see that a lot of small part genomes have moved to different areas. These change of order may cause the hpyerprocuct mutant and the null mutant. 
+
 ## 3.7 Annotate
 
-I used PROKKA to detect. I found a lot of CDS and vey small amount of rRNA, tRNA, tmRNA. I totally found 8531 features, including 8412 CDS, 21 rRNA, 94 tRNA, 1 tmRNA, 3 unknowns. Authors found 8534 genes. At the same time, 4658 genes are annotated as ‘hypothetical protein’. 
+I used PROKKA to detect. I found a lot of CDS and vey small amount of rRNA, tRNA, tmRNA. I totally found 8531 features, including 8412 CDS, 21 rRNA, 94 tRNA, 1 tmRNA, 3 unknowns. Authors found 8534 genes. The difference may due to analysis process difference. At the same time, 4658 genes are annotated as ‘hypothetical protein’. This can imply that these genes do not have significant similarity sequences or lack functional annotations in existing genomic databases. 
 
 ## 3.8 RNA reads data quality control and trimming
 
