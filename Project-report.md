@@ -49,7 +49,7 @@ The comparison coverage rate is 99%, and the similarity is also 99.99%, this mea
 | HP126 and R7 synteny comparison|
 
 
-![](images/HP126_to_DV3_act.png)
+![](https://github.com/yy578963/Genome_Analysis/blob/main/images/HP126_to_DV3_act.png)
 |:--:|
 | HP126 and DV3 synteny comparison|
 
