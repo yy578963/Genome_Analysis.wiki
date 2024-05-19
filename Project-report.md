@@ -93,7 +93,7 @@ Then, I draw the volcano plot between DV3/R7 and HP126/R7. X -axis usually repre
 | ![](images/FeatureCounts_HP126_to_R7_valcano.png) | ![](https://github.com/yy578963/Genome_Analysis/blob/main/images/Htseq_HP126_to_R7_valcano.png) |
 
 
-Finally, I draw the heatmap together will these 3 strains after choosing the top 30 genes with the most significant changes. 
+Finally, I draw the heatmap together will these 3 strains after choosing the top 30 genes with the most significant changes. Heatmaps use a color gradient to represent the values in the data matrix. Rows and columns of the heatmap represent individual samples or features. Heatmaps often employ clustering algorithms to group similar rows or columns together based on their expression patterns. The genes on the two picture below are ordered by the average of the expression value in different samples. 
 ![1](images/FeatureCounts_All_heatmap.png)
 |:--:|
 | FeatureCounts all heatmap |
