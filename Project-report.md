@@ -107,7 +107,11 @@ I also draw the heatmap which the genes on are ordered by highest absolute value
 | ![](https://github.com/yy578963/Genome_Analysis/blob/main/images/FeatureCounts_All_heatmap_new.png) | ![](https://github.com/yy578963/Genome_Analysis/blob/main/images/Htseq_All_heatmap_new.png) |
 
 
-
+![](images/FeatureCounts_HP126_to_DV3_heatmap.png)
+|:--:|
+| FeatureCounts HP126 and DV3 heatmap |
+![](images/Htseq_HP126_to_DV3_heatmap.png)
+| Htseq HP126 and DV3 heatmap |
 
 
 # 4 Conclusion
