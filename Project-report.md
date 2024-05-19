@@ -48,6 +48,11 @@ The comparison coverage rate is 99%, and the similarity is also 99.99%, this mea
 ![](https://github.com/yy578963/Genome_Analysis/blob/main/images/HP126_to_R7_act.png)
 | HP126 and R7 synteny comparison|
 
+
+![](images/HP126_to_DV3_act.png)
+|:--:|
+| HP126 and DV3 synteny comparison|
+
 ## 3.7 Annotate
 
 I used PROKKA to detect. I found a lot of CDS and vey small amount of rRNA, tRNA, tmRNA. I totally found 8531 features, including 8412 CDS, 21 rRNA, 94 tRNA, 1 tmRNA, 3 unknowns. Authors found 8534 genes. At the same time, 4658 genes are annotated as ‘hypothetical protein’. 
