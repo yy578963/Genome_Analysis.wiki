@@ -70,7 +70,7 @@ At least 99.59% reads have been mapped. It shows that the coverage of data is ve
 
 ## 3.10 Features Counting
 
-8412 features have been record by both FeatureCounts and Htseq. 
+8412 features have been record by both FeatureCounts and Htseq. This is consistent with the annotation result.
 
 ## 3.11 Differential Expression Analyze
 First, I use DEseq R package to pre-process data. Then use DESeq to create DESeqDataSet, including the expression data of the sample and their conditional information.  Then filter the genes with the gene expression count in all samples to 0. The DESeqDataSet object was analyzed for differential expression to identify the significantly different genes under different conditions. The results of the differential analysis are extracted, including the P-value adjusted by the log2 fold change (log2FC) of each gene. Overall, DESeq is used to identify genes from expression data that differ significantly in different conditions and provides a simple and efficient way to perform differential expression analysis.
@@ -119,9 +119,10 @@ From the DNA short reads quality control and trimming to RNA mapping, it turns o
 
 From the heatmap, we can find that the differences between wild type R7 and two mutant types mainly concentrated top 14 genes. So we draw conclusions, the mutation method has led to the expression of these genes' expression mutations.
 
-Null and high-product mutations are similar in the top 14 genes. It is hard to distinguish them only from the top 14. We can find OKNEPMEG_02319 has the maximum difference. And also, OKNEPMEG_08417, OKNEPMEG_06082, OKNEPMEG_06399 are also easy to  distinguish them. So we can conclude that these are the genes that cause null mutations and high-product mutations are OKNEPMEG_02319 and other genes that can help us to distinguish.
+From the the heatmap which the genes on are are ordered by the average of the expression value in different samples. Null and high-product mutations are similar in the top 14 genes. It is hard to distinguish them only from the top 14. We can find OKNEPMEG_02319 has the maximum difference. And also, OKNEPMEG_08417, OKNEPMEG_06082, OKNEPMEG_06399 are also easy to distinguish them. Another heatmap has a similar result. Top 9 genes can be used to distinguish wild type R7 and two mutant types. If we need to distinguish two mutant types, we need to combine OKNEPMEG_01083, OKNEPMEG_02019 and so on. But when I search these gene in annotation, they are marked as "hypothetical protein". I can not draw conclusion based on this. 
 
-Another heatmap has a similar result. Top 9 genes can be used to distinguish wild type R7 and two mutant types. If we need to distinguish two mutant types, we need to combine OKNEPMEG_01083, OKNEPMEG_02019 and so on. 
+Thus, I draw the heatmap which the genes on are ordered by highest absolute value of the Log2FC. From the FeatureCounts all heatmap, it is easy to distinguish wild type and two mutant type. We can identify a lot of genes that have been mutant. But it is hard to distinguish two mutant type. Thus, I draw the heatmap between HP126 and DV3. It is also easy to distinguish them. The similar result is generated from Htseq result. 
 
-All genes I found here may play a more or less role in oxytetracycline synthesis, making the HP126 strain highly produce.
+I search "OKNEPMEG_07133" in annotation, this gene produces S-(hydroxymethyl)mycothiol dehydrogenase. "OKNEPMEG_07864" produces RNA polymerase sigma factor SigF and so on. They take part in bacterial life activity and oxytetracycline biosynthesis.
 
+And also genes used to distinguish two mutant type also have some function. Such as "OKNEPMEG_00489" produces 12-dehydrotetracycline 5-monooxygenase/anhydrotetracycline 6-monooxygenase, "OKNEPMEG_02850" produces Alkyl hydroperoxide reductase AhpD, "OKNEPMEG_00482" produces 6-methylpretetramide 4-monooxygenase and so on. Some genes and functions are also mentioned in the paper.
