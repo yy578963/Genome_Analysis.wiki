@@ -77,7 +77,7 @@ Then, I draw the volcano plot between DV3/R7 and HP126/R7, I can find a lot of g
 
 | FeatureCounts HP126 and R7 volcano | Htseq HP126 and R7 volcano |
 |:--:|:--:|
-| ![](images/FeatureCounts_HP126_to_R7_valcano.png) | [](https://github.com/yy578963/Genome_Analysis/blob/main/images/Htseq_HP126_to_R7_valcano.png) |
+| ![](images/FeatureCounts_HP126_to_R7_valcano.png) | ![](https://github.com/yy578963/Genome_Analysis/blob/main/images/Htseq_HP126_to_R7_valcano.png) |
 
 
 Finally, I draw the heatmap together will these 3 strains after choosing the top 30 genes with the most significant changes. 
