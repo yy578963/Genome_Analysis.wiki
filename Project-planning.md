@@ -1,11 +1,11 @@
-1 Overview of the project
+# 1 Overview of the project
 
 
-1.1 Goals 
+## 1.1 Goals 
 
 Oxytetracycline is an important inhibitor of a couple of bacteria. Its biosynthetic processes are complex. Thus, industrial production mainly depends on classical mutants of Streptomyces rimosus. We want to reveal the key mechanism of the increase in oxytetracycline production by detecting difference between wild-type and hyperproducing strains from multiomics. 
 
-1.2 Samples and Data
+## 1.2 Samples and Data
 
 We have three types of samples. R7 is the wildtype strain. HP126 is the hyperproducer strain. DV3 is the null mutant strain. 
 We have two type of DNA data and one type of RNA data. DNA short reads is generated form Illumina MiSeq. DNA long reads is generated from Nanopore. RNA reads is generated from Illumina NextSeq. RNA reads data has three repetition.
@@ -18,7 +18,7 @@ We have two type of DNA data and one type of RNA data. DNA short reads is genera
 | RNA reads  of sample B| SRR24516463  | SRR24516460 | SRR24516457 |
 | RNA reads  of sample C| SRR24516462  | SRR24516459 | SRR24516456 |
 
-2 Analyses and Softwares 
+# 2 Analyses and Softwares 
 
 ```mermaid
 graph TD;
@@ -46,7 +46,7 @@ graph TD;
 
 
 
-3 Time plan
+# 3 Time plan
 
 | Day      | hours  | Process | Status | Data Type | Software | Estimated Time|
 |-------|---------|---------|---------|---------|---------|---------|
@@ -64,7 +64,7 @@ graph TD;
 | 4/20 | ~ 3 min/ ~ 3 h | RNA features counting |complete| .txt |FeatureCounts/Htseq|< 5 min/sample (2 cores)/ ~ 30 min/sample (2 cores)|
 | 4/26 | ~ 2 min  | RNA differential expression analysis | complete | .png |DESeq2|--|
 
-4 Data management plan
+# 4 Data management plan
 
 ````markdown
 data/
