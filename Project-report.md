@@ -39,7 +39,12 @@ From MUMmerplot, almost all the comparison results have a percentage of identity
 
 3.6 Synteny comparison 
 
-The comparison coverage rate is 99%, and the similarity is also 99.99%, this means synteny does exit. But I temporaryly cannot visualize it.
+The comparison coverage rate is 99%, and the similarity is also 99.99%, this means synteny does exit.
+![](images/DV3_to_R7_act.png)
+|:--:|
+| DV3 and R7 synteny comparison|
+![](images/HP126_to_DV3_act.png)
+| HP126 and R7 synteny comparison|
 
 3.7 Annotate
 
