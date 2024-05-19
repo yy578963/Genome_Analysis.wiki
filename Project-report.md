@@ -71,7 +71,7 @@ Finally, I draw the heatmap together will these 3 strains after choosing the top
 |:--:|
 | FeatureCounts all heatmap |
 ![](https://github.com/yy578963/Genome_Analysis/blob/main/images/Htseq_All_heatmap.png)
-
+| Htseq all heatmap |
 Another heatmap plot is stored under images/.
 
 
