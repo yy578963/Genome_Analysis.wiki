@@ -100,6 +100,13 @@ Finally, I draw the heatmap together will these 3 strains after choosing the top
 ![](https://github.com/yy578963/Genome_Analysis/blob/main/images/Htseq_All_heatmap.png)
 | Htseq all heatmap |
 
+I also draw the heatmap which the genes on are ordered by highest absolute value of the Log2FC.
+
+| FeatureCounts all heatmap | Htseq all heatmap |
+|:--:|:--:|
+| ![](images/FeatureCounts_All_heatmap_new.png) | ![](images/Htseq_All_heatmap_new.png) |
+
+
 
 
 # 4 Conclusion
