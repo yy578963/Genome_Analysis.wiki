@@ -120,3 +120,29 @@ From the DNA short reads quality control and trimming to RNA mapping, it turns o
 
 From the heatmap, we can find that the differences between wild type R7 and two mutant types. So we draw conclusions, the mutation method has led to the expression of these genes' expression mutations.
 
+| ID                 | Product                                                                      |
+|--------------------|------------------------------------------------------------------------------|
+| OKNEPMEG_00830     | Chaplin-D                                                                    |
+| OKNEPMEG_00194     | Extracellular small neutral protease                                         |
+| OKNEPMEG_00727     | Cytolethal distending toxin subunit B                                        |
+| OKNEPMEG_00812     | Putative non-heme bromoperoxidase BpoC                                       |
+| OKNEPMEG_00831     | Putative glutamate--cysteine ligase 2                                        |
+| OKNEPMEG_03398     | putative protein                                                             |
+| OKNEPMEG_03712     | 12-dehydrotetracycline 5-monooxygenase/anhydrotetracycline 6-monooxygenase   |
+| OKNEPMEG_04103     | Daunorubicin/doxorubicin resistance ABC transporter permease protein DrrB    |
+| OKNEPMEG_05935     | Daunorubicin/doxorubicin resistance ATP-binding protein DrrA                 |
+| OKNEPMEG_07864     | RNA polymerase sigma factor SigF                                             |
+| OKNEPMEG_07947     | RNA polymerase sigma factor SigF                                             |
+| OKNEPMEG_07979     | putative carboxylesterase nap                                                |
+| OKNEPMEG_07985     | L-Lysine--8-amino-7-oxononanoate transaminase                                |
+| OKNEPMEG_08002     | Tyrocidine synthase 1                                                        |
+| OKNEPMEG_08055     | HTH-type transcriptional regulator GltR                                      |
+| OKNEPMEG_08114     | RutC family protein YjgH                                                     |
+| OKNEPMEG_08262     | FMNH(2)-dependent dimethylsulfone monooxygenase                              |
+| OKNEPMEG_08266     | HTH-type transcriptional regulator MetR                                      |
+| OKNEPMEG_08272     | Endo-beta-N-acetylglucosaminidase H                                          |
+| OKNEPMEG_08277     | putative lipoprotein aminopeptidase LpqL                                     |
+| OKNEPMEG_08294     | Dimodular nonribosomal peptide synthase                                      |
+| OKNEPMEG_08309     | IS701 family transposase ISSav4                                              |
+
+
