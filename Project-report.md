@@ -83,11 +83,10 @@ Second, I draw the PCA plot using the count result from both tools. Form the plo
 
 
 Then, I draw the volcano plot between DV3/R7 and HP126/R7. X -axis usually represents the level of difference in genetic differences, Y-axis represents statistical significance, usually represented by the negative logarithm of the p-value. Each point represents a gene, genes have 3 significant levels. The horizontal and vertical lines are thresholds for differential expression. It is clear that a lot of genes have changed their expression level. This may be caused by mutant and cause hyperproduct. 
-| ![](images/FeatureCounts_DV3_to_R7_valcano.png) | 
-|:--:|
-| FeatureCounts DV3 and R7 volcano |
-|![](images/Htseq_DV3_to_R7_valcano.png) |
-| Htseq DV3 and R7 volcano |
+| FeatureCounts DV3 and R7 volcano | Htseq DV3 and R7 volcano |
+|:--:|:--:|
+| ![FeatureCounts DV3 and R7 volcano](images/FeatureCounts_DV3_to_R7_valcano.png) | ![Htseq DV3 and R7 volcano](images/Htseq_DV3_to_R7_valcano.png) |
+
 
 | FeatureCounts HP126 and R7 volcano | Htseq HP126 and R7 volcano |
 |:--:|:--:|
