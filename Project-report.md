@@ -95,23 +95,23 @@ Then, I draw the volcano plot between DV3/R7 and HP126/R7. X -axis usually repre
 
 Finally, I draw the heatmap. Heatmaps use a color gradient to represent the values in the data matrix. Rows and columns of the heatmap represent individual samples or features. Heatmaps often employ clustering algorithms to group similar rows or columns together based on their expression patterns. The genes on the two picture below are ordered by highest absolute value of the Log2FC. 
 
-![](images/FeatureCounts_HP126_to_R7_heatmap.png)
+![](https://github.com/yy578963/Genome_Analysis/blob/main/images/FeatureCounts_HP126_to_R7_heatmap.png)
 |:--:|
 | FeatureCounts HP126 and R7 heatmap |
-![](images/Htseq_HP126_to_R7_heatmap.png)
+![](https://github.com/yy578963/Genome_Analysis/blob/main/images/Htseq_HP126_to_R7_heatmap.png)
 | Htseq HP126 and R7 heatmap |
 
-![](images/FeatureCounts_DV3_to_R7_heatmap.png)
+![](https://github.com/yy578963/Genome_Analysis/blob/main/images/FeatureCounts_DV3_to_R7_heatmap.png)
 |:--:|
 | FeatureCounts DV3 and R7 heatmap |
-![](images/Htseq_DV3_to_R7_heatmap.png)
+![](https://github.com/yy578963/Genome_Analysis/blob/main/images/Htseq_DV3_to_R7_heatmap.png)
 | Htseq DV3 and R7 heatmap |
 
 
-![](images/FeatureCounts_HP126_to_DV3_heatmap.png)
+![](https://github.com/yy578963/Genome_Analysis/blob/main/images/FeatureCounts_HP126_to_DV3_heatmap.png)
 |:--:|
 | FeatureCounts HP126 and DV3 heatmap |
-![](images/Htseq_HP126_to_DV3_heatmap.png)
+![](https://github.com/yy578963/Genome_Analysis/blob/main/images/Htseq_HP126_to_DV3_heatmap.png)
 | Htseq HP126 and DV3 heatmap |
 
 # 4 Conclusion
