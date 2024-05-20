@@ -103,15 +103,19 @@ Finally, I draw the heatmap together will these 3 strains after choosing the top
 
 I also draw the heatmap which the genes on are ordered by highest absolute value of the Log2FC.
 
-| FeatureCounts all heatmap | Htseq all heatmap |
-|:--:|:--:|
-| ![](https://github.com/yy578963/Genome_Analysis/blob/main/images/FeatureCounts_All_heatmap_new.png) | ![](https://github.com/yy578963/Genome_Analysis/blob/main/images/Htseq_All_heatmap_new.png) |
+
+| ![](https://github.com/yy578963/Genome_Analysis/blob/main/images/FeatureCounts_All_heatmap_new.png) 
+|:--:|
+| FeatureCounts all heatmap |
+![](https://github.com/yy578963/Genome_Analysis/blob/main/images/Htseq_All_heatmap_new.png)
+| Htseq all heatmap |
 
 
-| FeatureCounts HP126 and DV3 heatmap | Htseq HP126 and DV3 heatmap |
-|:--:|:--:|
-| ![FeatureCounts HP126 and DV3 heatmap](https://github.com/yy578963/Genome_Analysis/blob/main/images/FeatureCounts_HP126_to_DV3_heatmap.png) | ![Htseq HP126 and DV3 heatmap](https://github.com/yy578963/Genome_Analysis/blob/main/images/Htseq_HP126_to_DV3_heatmap.png) |
-
+![FeatureCounts HP126 and DV3 heatmap](https://github.com/yy578963/Genome_Analysis/blob/main/images/FeatureCounts_HP126_to_DV3_heatmap.png) 
+|:--:|
+| FeatureCounts HP126 and DV3 heatmap |
+![Htseq HP126 and DV3 heatmap](https://github.com/yy578963/Genome_Analysis/blob/main/images/Htseq_HP126_to_DV3_heatmap.png)
+| Htseq HP126 and DV3 heatmap |
 
 
 # 4 Conclusion
