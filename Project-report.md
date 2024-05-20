@@ -108,11 +108,14 @@ Finally, I draw the heatmap. Heatmaps use a color gradient to represent the valu
 | Htseq DV3 and R7 heatmap |
 
 From four heatmaps, I found serval genes to distinguish wild type and mutant type. And then I remove all ‘hypothetical protein’.
-![](images/genes_HP126_R7.png)
+![](https://github.com/yy578963/Genome_Analysis/blob/main/images/genes_HP126_R7.png)
 |:--:|
 | Genes distinguish HP126 and R7 |
-![](images/genes_DV3_R7.png)
+![](https://github.com/yy578963/Genome_Analysis/blob/main/images/genes_DV3_R7.png)
 | Genes distinguish DV3 and R7 |
+
+Orange lines mean genes express more in mutant type. Purple lines mean genes express more in wild type. Extracellular small neutral protease aids in protein degradation and absorption in bacteria. This may contribute to the raw material acquisition. 12-dehydrotetracycline 5-monooxygenase/anhydrotetracycline 6-monooxygenase takes part in critical steps in the biosynthetic pathway of tetracycline antibiotics. It should express more in mutant type. This is strange. RNA polymerase sigma factor SigF regulates the selective recognition and binding of RNA polymerase to specific promoter sequences. FMNH(2)-dependent dimethylsulfone monooxygenase monooxygenase involved in the metabolism pathway of dimethylsulfone. Endo-beta-N-acetylglucosaminidase H facilitates the degradation and metabolism of glycoproteins. This may indirectly consume CoA. Flavin prenyltransferase UbiX takes part in biosynthesis of the cofactor FAD (flavin adenine dinucleotide). Dihydrolipoyl dehydrogenase are involved in the reactions of the tricarboxylic acid cycle (TCA cycle). These path way will consume a important intermediate material CoA, so it is restrained. Transcriptional regulatory protein LnrK is a transcriptional regulatory protein involved in modulating gene expression. This may improve more oxytetracycline synthesis pathway genes to express.
+
 
 ![](https://github.com/yy578963/Genome_Analysis/blob/main/images/FeatureCounts_HP126_to_DV3_heatmap.png)
 |:--:|
@@ -120,8 +123,13 @@ From four heatmaps, I found serval genes to distinguish wild type and mutant typ
 ![](https://github.com/yy578963/Genome_Analysis/blob/main/images/Htseq_HP126_to_DV3_heatmap.png)
 | Htseq HP126 and DV3 heatmap |
 
+Orange lines mean genes express more in hyperproduct mutant type. Purple lines mean genes express more in null mutant type.
+Protein-L-isoaspartate O-methyltransferase is used for protein stability and function. It is hard to explain. Mitomycin biosynthesis 6-O-methyltransferase is involved in the biosynthesis pathway of mitomycin antibiotics. 2-succinylbenzoate--CoA ligase participates in the metabolism of aromatic acids. Putative ketoacyl reductase join in the key step in fatty acid synthesis. 5a,11a-dehydrotetracycline/5a,11a-dehydrooxytetracycline reductase is involved in the biosynthesis pathway of tetracycline antibiotics. N,N-dimethyltransferase OxyT is involved in the biosynthesis of tetracycline antibiotics.Tetracycline resistance ribosomal protection protein Otr(A) is a resistance protein involved in bacterial resistance to tetracycline antibiotics. These proteins function is important to oxytetracycline production. 
+
 # 4 Conclusion
 
 From the DNA short reads quality control and trimming to RNA mapping, it turns out that we have a very good data set for differential expression analysis. 
 
-From the heatmap, we can find that the differences between wild type R7 and two mutant types. So we draw conclusions, the mutation method has led to the expression of these genes' expression mutations.
+From the heatmap, we can find that the differences between wild type R7 and two mutant types. From the function of genes I find, I draw the conclusion that the hyperproduct strain produce more oxytetracycline by enhancement of oxytetracycline synthesis pathway, increase in COA supply, reduction of metabolic channels related to competitive products.
+
+
