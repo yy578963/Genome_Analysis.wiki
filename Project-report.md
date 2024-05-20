@@ -107,6 +107,12 @@ Finally, I draw the heatmap. Heatmaps use a color gradient to represent the valu
 ![](https://github.com/yy578963/Genome_Analysis/blob/main/images/Htseq_DV3_to_R7_heatmap.png)
 | Htseq DV3 and R7 heatmap |
 
+From four heatmaps, I found serval genes to distinguish wild type and mutant type. And then I remove all ‘hypothetical protein’.
+![](images/genes_HP126_R7.png)
+|:--:|
+| Genes distinguish HP126 and R7 |
+![](images/genes_DV3_R7.png)
+| Genes distinguish DV3 and R7 |
 
 ![](https://github.com/yy578963/Genome_Analysis/blob/main/images/FeatureCounts_HP126_to_DV3_heatmap.png)
 |:--:|
